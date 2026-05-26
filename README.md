@@ -1,7 +1,7 @@
 # rkbx_cue_bridge
 
 Bridges rekordbox hot-cue points to Synesthesia scene changes over OSC —
-by reading rekordbox's memory (via rkbx_link), not the screen.
+by reading rekordbox's memory (via rkbx_link)
 
 ```
 rekordbox ──memory──> rkbx_link ──OSC──> rkbx_cue_bridge ──OSC──> Synesthesia
