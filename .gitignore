@@ -1,0 +1,37 @@
+# rkbx_link's own config: contains your LICENSE KEY — never publish
+config
+
+# rkbx_link binary — paid product, do NOT redistribute
+rkbx_link.exe
+rkbx_link_win/
+rkbx_link_mac*
+*.dll
+
+# rekordbox collection exports: huge + contain your music library and
+# full file paths
+*.xml
+
+# autofire's saved settings: contains your local paths + chosen playlist
+rkbx_cue_bridge.config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor stuff
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
